@@ -111,7 +111,7 @@ const DigitalFuturePage: React.FC = () => {
       <div ref={contentRef} className="container mx-auto px-6 py-20">
         <div className="max-w-4xl mx-auto mb-24">
           <p className="text-xl leading-relaxed">
-            For over a decade, Techlab Studio has been a driving force for innovation in architecture and interior design, consistently raising the bar with each new space that we create. Through our ongoing exploration of the digital realm, we have maintained a position of leadership, while propelling the advancement of technology in our industry.
+            For over a decade, Blubloom Interiors has been a driving force for innovation in architecture and interior design, consistently raising the bar with each new space that we create. Through our ongoing exploration of the digital realm, we have maintained a position of leadership, while propelling the advancement of technology in our industry.
           </p>
           <p className="text-xl leading-relaxed mt-6">
             Our team is focused on cutting-edge digital products, leveraging our Intellectual Property through big data management, analysis-driven design, and the incorporation of new generative processes.
@@ -178,7 +178,7 @@ const DigitalFuturePage: React.FC = () => {
           
           <div className="max-w-4xl mb-10">
             <p className="text-xl">
-              The goal of the Digital team is simple: to keep driving Techlab Studio forward, offering new products, services and insights that boost functionality for our clients and enhance the experience of their users. With that aim, we focus our attention in four key areas.
+              The goal of the Digital team is simple: to keep driving Blubloom Interiors forward, offering new products, services and insights that boost functionality for our clients and enhance the experience of their users. With that aim, we focus our attention in four key areas.
             </p>
           </div>
           
@@ -231,7 +231,7 @@ const DigitalFuturePage: React.FC = () => {
             <p className="text-primary text-sm mb-2">Digital Product</p>
             <h2 className="section-title mb-8">SpaceTwin</h2>
             <p className="text-xl mb-8">
-              SpaceTwin is an immersive 3D web platform from Techlab Studio that transforms the process of visualizing a real-world space, whether as part of the design and review process, or once the space is fully constructed. It enables property owners and operators to seamlessly explore, visualize, and create digital content within their space.
+              SpaceTwin is an immersive 3D web platform from Blubloom Interiors that transforms the process of visualizing a real-world space, whether as part of the design and review process, or once the space is fully constructed. It enables property owners and operators to seamlessly explore, visualize, and create digital content within their space.
             </p>
             <Link 
               to="/products/spacetwin" 

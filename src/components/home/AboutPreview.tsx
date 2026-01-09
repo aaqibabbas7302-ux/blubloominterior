@@ -67,7 +67,7 @@ const AboutPreview: React.FC = () => {
             <span className="block text-sm text-neutral-500 uppercase tracking-wider mb-4">Our Studio</span>
             <h2 className="text-3xl md:text-4xl font-serif mb-8">Crafting environments that inspire</h2>
             <p className="text-lg text-neutral-700 mb-6">
-              Techlab Studio is an award-winning architecture and interior design practice founded on the belief that design has the power to transform people's lives. Our approach combines innovative thinking with technical excellence, creating spaces that are both beautiful and functional.
+              Blubloom Interiors is an award-winning architecture and interior design practice founded on the belief that design has the power to transform people's lives. Our approach combines innovative thinking with technical excellence, creating spaces that are both beautiful and functional.
             </p>
             <p className="text-lg text-neutral-700 mb-10">
               With a diverse portfolio spanning residential, commercial, and cultural projects, our team brings a wealth of experience and a fresh perspective to every challenge.
@@ -87,7 +87,7 @@ const AboutPreview: React.FC = () => {
             <div className="relative">
               <img 
                 src="https://images.pexels.com/photos/1170412/pexels-photo-1170412.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260" 
-                alt="Techlab Studio team" 
+                alt="Blubloom Interiors team" 
                 className="w-full h-[500px] object-cover"
               />
               <div className="absolute bottom-0 right-0 transform translate-y-1/4 translate-x-1/4 -z-10 bg-primary w-64 h-64"></div>

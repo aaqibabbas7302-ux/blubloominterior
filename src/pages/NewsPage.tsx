@@ -16,7 +16,7 @@ interface NewsItem {
 const newsItems: NewsItem[] = [
   {
     id: 1,
-    title: 'Techlab Studio Wins International Design Award',
+    title: 'Blubloom Interiors Wins International Design Award',
     excerpt: 'Our Skyline Residences project has been recognized for excellence in sustainable residential design at this year&#39;s International Design Awards.',
     date: 'June 15, 2024',
     image: 'https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260',
@@ -25,7 +25,7 @@ const newsItems: NewsItem[] = [
   {
     id: 2,
     title: 'New Cultural Center Project Announced',
-    excerpt: 'Techlab Studio has been selected to design the new Downtown Cultural Center, a landmark project that will revitalize the arts district.',
+    excerpt: 'Blubloom Interiors has been selected to design the new Downtown Cultural Center, a landmark project that will revitalize the arts district.',
     date: 'May 28, 2024',
     image: 'https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260',
     category: 'Projects'
@@ -48,7 +48,7 @@ const newsItems: NewsItem[] = [
   },
   {
     id: 5,
-    title: 'Techlab Studio Expands Team with New Design Director',
+    title: 'Blubloom Interiors Expands Team with New Design Director',
     excerpt: 'We&#39;re pleased to welcome Marcus Williams as our new Design Director, bringing his extensive experience in commercial and cultural projects.',
     date: 'February 15, 2024',
     image: 'https://images.pexels.com/photos/1170412/pexels-photo-1170412.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260',

@@ -61,17 +61,17 @@ const disciplines = [
 
 const companies = [
   {
-    name: 'Techlab Interiors',
+    name: 'Blubloom Interiors',
     description: 'Specialized interior design practice focusing on premium residential and commercial spaces.',
     logo: 'https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'
   },
   {
-    name: 'Techlab XR',
+    name: 'Blubloom XR',
     description: 'Extended reality studio focused on immersive architectural visualization and digital experiences.',
     logo: 'https://images.pexels.com/photos/3861958/pexels-photo-3861958.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'
   },
   {
-    name: 'Techlab Consulting',
+    name: 'Blubloom Consulting',
     description: 'Strategic design consultancy offering expertise in architectural programming and user experience.',
     logo: 'https://images.pexels.com/photos/3183153/pexels-photo-3183153.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'
   }

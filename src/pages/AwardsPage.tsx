@@ -183,7 +183,7 @@ const AwardsPage: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
             <blockquote className="italic text-neutral-700 border-l-4 border-primary pl-6">
               <p className="mb-4">
-                "Techlab Studio consistently delivers designs that are both visionary and functional,
+                "Blubloom Interiors consistently delivers designs that are both visionary and functional,
                 setting new standards in architectural excellence."
               </p>
               <footer className="text-sm">

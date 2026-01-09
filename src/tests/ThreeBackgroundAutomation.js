@@ -41,7 +41,7 @@ const testThreeBackground = async (page) => {
   await page.screenshot({ path: 'projects-page.png' });
   
   // Navigate back to homepage
-  await page.click('text=TECHLAB STUDIO');
+  await page.click('text=Blubloom Interiors');
   await page.waitForURL('**/');
   
   // Take a screenshot of the homepage after returning
@@ -68,7 +68,7 @@ const testThreeBackground = async (page) => {
  *    - Use mcp_Playwright_browser_click to click it
  * 
  * 5. Navigate back to homepage:
- *    - Find the TECHLAB STUDIO logo/link
+ *    - Find the Blubloom Interiors logo/link
  *    - Use mcp_Playwright_browser_click to click it
  * 
  * 6. Compare screenshots to verify visual consistency

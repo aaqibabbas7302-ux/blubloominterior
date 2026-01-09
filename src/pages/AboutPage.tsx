@@ -92,12 +92,12 @@ const AboutUsPage: React.FC = () => {
       >
         <img 
           src="https://images.pexels.com/photos/1170412/pexels-photo-1170412.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260" 
-          alt="Techlab Studio" 
+          alt="Blubloom Interiors" 
           className="absolute inset-0 w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
           <div className="text-center text-white px-6">
-            <h1 className="mb-6">About Techlab Studio</h1>
+            <h1 className="mb-6">About Blubloom Interiors</h1>
             <p className="max-w-2xl mx-auto text-xl md:text-2xl font-light">
               A visionary architecture and interior design studio
             </p>
@@ -111,7 +111,7 @@ const AboutUsPage: React.FC = () => {
           <div className="content-block mb-16">
             <h2 className="text-3xl md:text-4xl font-serif mb-8">Our Story</h2>
             <p className="text-lg text-neutral-700 mb-6">
-              Founded in 2010, Techlab Studio began as a small practice with a big vision: to create 
+              Founded in 2010, Blubloom Interiors began as a small practice with a big vision: to create 
               architecture that positively impacts people's lives and the environment. Our founders, 
               renowned architects with decades of experience, assembled a team of talented designers 
               who shared their passion for innovative and sustainable design.
@@ -127,7 +127,7 @@ const AboutUsPage: React.FC = () => {
           <div className="content-block mb-16">
             <h2 className="text-3xl md:text-4xl font-serif mb-8">Our Philosophy</h2>
             <p className="text-lg text-neutral-700 mb-6">
-              At Techlab Studio, we believe that thoughtful design has the power to transform spaces, 
+              At Blubloom Interiors, we believe that thoughtful design has the power to transform spaces, 
               communities, and lives. Our work is guided by three core principles:
             </p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-10">

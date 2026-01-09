@@ -37,7 +37,7 @@ const Header: React.FC = () => {
           onMouseEnter={() => setCursorType('hover')}
           onMouseLeave={() => setCursorType('default')}
         >
-          TECHLAB STUDIO
+          Blubloom Interiors
         </Link>
 
         {/* Desktop Navigation */}

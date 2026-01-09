@@ -196,7 +196,7 @@ const UrbanDesignPage: React.FC = () => {
             muted
             loop
             playsInline
-            src="https://assets.techlab-studio.com/videos/urban-design-bg.mp4"
+            src="https://assets.blubloominteriors.com/videos/urban-design-bg.mp4"
           /> */}
         </div>
         <div className="absolute inset-0 bg-black bg-opacity-50 z-10"></div>
@@ -222,7 +222,7 @@ const UrbanDesignPage: React.FC = () => {
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-8">Shaping Cities for People</h2>
             <p className="text-lg mb-6">
-              At Techlab Studio, our Urban Design practice creates sustainable, vibrant urban spaces that put people at the center. We believe that great cities are built through thoughtful planning that balances environmental responsibility, social equity, economic vitality, and cultural richness.
+              At Blubloom Interiors, our Urban Design practice creates sustainable, vibrant urban spaces that put people at the center. We believe that great cities are built through thoughtful planning that balances environmental responsibility, social equity, economic vitality, and cultural richness.
             </p>
             <p className="text-lg mb-6">
               Our approach integrates architecture, landscape design, and strategic planning to address the complex challenges facing contemporary cities. From revitalizing urban cores to developing new districts, we work at multiple scales to enhance the quality and character of urban environments.

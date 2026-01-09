@@ -196,7 +196,7 @@ const ArchitecturePage: React.FC = () => {
             muted
             loop
             playsInline
-            src="https://assets.techlab-studio.com/videos/architecture-bg.mp4"
+            src="https://assets.blubloominteriors.com/videos/architecture-bg.mp4"
           /> */}
         </div>
         <div className="absolute inset-0 bg-black bg-opacity-50 z-10"></div>
@@ -222,7 +222,7 @@ const ArchitecturePage: React.FC = () => {
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-8">Our Architectural Vision</h2>
             <p className="text-lg mb-6">
-              At Techlab Studio, architecture is more than building design—it's the art and science of shaping experiences through space. We create environments that respond intuitively to human needs while pushing the boundaries of what's possible through innovation, technology, and sustainable thinking.
+              At Blubloom Interiors, architecture is more than building design—it's the art and science of shaping experiences through space. We create environments that respond intuitively to human needs while pushing the boundaries of what's possible through innovation, technology, and sustainable thinking.
             </p>
             <p className="text-lg mb-6">
               Our designs emerge from a deep understanding of context—cultural, environmental, social, and economic. We believe that truly successful architecture resonates with its surroundings while creating something distinctive and forward-looking. From concept to completion, we maintain a commitment to excellence in both big-picture thinking and meticulous detailing.

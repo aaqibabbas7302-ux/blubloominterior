@@ -17,13 +17,13 @@ interface NewsItem {
 const newsItems: NewsItem[] = [
   {
     id: 1,
-    title: 'Techlab Studio Wins International Design Award',
+    title: 'Blubloom Interiors Wins International Design Award',
     excerpt: 'Our Skyline Residences project has been recognized for excellence in sustainable residential design at this year&#39;s International Design Awards.',
     date: 'June 15, 2024',
     image: 'https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260',
     category: 'Awards',
     content: `
-      <p>We are thrilled to announce that Techlab Studio has been honored with the prestigious Excellence in Sustainable Design award at this year&#39;s International Design Awards ceremony held in London.</p>
+      <p>We are thrilled to announce that Blubloom Interiors has been honored with the prestigious Excellence in Sustainable Design award at this year&#39;s International Design Awards ceremony held in London.</p>
       
       <p>The award recognizes our Skyline Residences project, a groundbreaking residential development that pushes the boundaries of sustainable architecture while maintaining luxurious aesthetics and functionality.</p>
       
@@ -43,22 +43,22 @@ const newsItems: NewsItem[] = [
       
       <h3>A Team Achievement</h3>
       
-      <p>"This award belongs to our entire team, who worked tirelessly to realize a vision of sustainability without compromise," said Alexandra Chen, Principal Architect and Founder of Techlab Studio. "We believe that environmentally responsible design doesn&#39;t have to sacrifice beauty or comfort, and Skyline Residences demonstrates that principle in action."</p>
+      <p>"This award belongs to our entire team, who worked tirelessly to realize a vision of sustainability without compromise," said Alexandra Chen, Principal Architect and Founder of Blubloom Interiors. "We believe that environmentally responsible design doesn&#39;t have to sacrifice beauty or comfort, and Skyline Residences demonstrates that principle in action."</p>
       
       <p>The International Design Awards are among the most respected recognitions in the architecture and design industry, celebrating projects that demonstrate exceptional creativity, innovation, and technical excellence.</p>
       
-      <p>This award adds to Techlab Studio&#39;s growing collection of honors, reinforcing our position as leaders in sustainable architectural design. We look forward to continuing to push the boundaries of what&#39;s possible in creating spaces that are both environmentally responsible and truly inspiring.</p>
+      <p>This award adds to Blubloom Interiors&#39;s growing collection of honors, reinforcing our position as leaders in sustainable architectural design. We look forward to continuing to push the boundaries of what&#39;s possible in creating spaces that are both environmentally responsible and truly inspiring.</p>
     `
   },
   {
     id: 2,
     title: 'New Cultural Center Project Announced',
-    excerpt: 'Techlab Studio has been selected to design the new Downtown Cultural Center, a landmark project that will revitalize the arts district.',
+    excerpt: 'Blubloom Interiors has been selected to design the new Downtown Cultural Center, a landmark project that will revitalize the arts district.',
     date: 'May 28, 2024',
     image: 'https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260',
     category: 'Projects',
     content: `
-      <p>Techlab Studio is proud to announce that we have been selected as the lead architectural firm for the design of the new Downtown Cultural Center, a transformative project set to become the centerpiece of the city&#39;s arts district revitalization.</p>
+      <p>Blubloom Interiors is proud to announce that we have been selected as the lead architectural firm for the design of the new Downtown Cultural Center, a transformative project set to become the centerpiece of the city&#39;s arts district revitalization.</p>
       
       <p>Following an international competition that attracted entries from over 50 renowned architecture firms, our design was unanimously chosen by the selection committee for its innovative approach, community integration, and respect for the historical context of the neighborhood.</p>
       
@@ -90,9 +90,9 @@ const newsItems: NewsItem[] = [
       
       <p>Beyond its environmental considerations, the design emphasizes social sustainability through accessible public spaces, flexible programming areas, and integration with the surrounding neighborhood.</p>
       
-      <p>"We&#39;re honored to have been entrusted with this important project," said Marcus Williams, Design Director at Techlab Studio. "The Downtown Cultural Center will not only be a home for the arts but also a catalyst for community engagement and urban regeneration. We&#39;ve designed it as a place where everyone belongs, where creativity can thrive, and where the city&#39;s cultural identity can be celebrated and strengthened."</p>
+      <p>"We&#39;re honored to have been entrusted with this important project," said Marcus Williams, Design Director at Blubloom Interiors. "The Downtown Cultural Center will not only be a home for the arts but also a catalyst for community engagement and urban regeneration. We&#39;ve designed it as a place where everyone belongs, where creativity can thrive, and where the city&#39;s cultural identity can be celebrated and strengthened."</p>
       
-      <p>Construction is scheduled to begin in September 2024, with completion anticipated in early 2027. Techlab Studio will be collaborating with local engineering firm Structural Innovations and landscape architects Green Urban for this landmark project.</p>
+      <p>Construction is scheduled to begin in September 2024, with completion anticipated in early 2027. Blubloom Interiors will be collaborating with local engineering firm Structural Innovations and landscape architects Green Urban for this landmark project.</p>
     `
   },
   {
@@ -103,25 +103,25 @@ const newsItems: NewsItem[] = [
     image: 'https://images.pexels.com/photos/1181263/pexels-photo-1181263.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260',
     category: 'Articles',
     content: `
-      <p>In an era where climate consciousness is increasingly influencing all aspects of design, architecture stands at a pivotal intersection of aesthetics, functionality, and environmental responsibility. Alexandra Chen, Principal Architect and Founder of Techlab Studio, recently shared her perspectives on integrating sustainability into modern architectural practice.</p>
+      <p>In an era where climate consciousness is increasingly influencing all aspects of design, architecture stands at a pivotal intersection of aesthetics, functionality, and environmental responsibility. Alexandra Chen, Principal Architect and Founder of Blubloom Interiors, recently shared her perspectives on integrating sustainability into modern architectural practice.</p>
       
       <h3>Beyond Green Buildings</h3>
       
       <p>"Sustainability in architecture has evolved far beyond simply reducing energy consumption or obtaining green certifications," explains Chen. "Today, it encompasses a holistic approach that considers the entire lifecycle of a building, its impact on occupants&#39; wellbeing, and its relationship with the surrounding community and ecosystem."</p>
       
-      <p>This expanded definition of sustainable architecture is evident in Techlab Studio&#39;s recent projects, which incorporate innovative strategies that go beyond conventional green building practices:</p>
+      <p>This expanded definition of sustainable architecture is evident in Blubloom Interiors&#39;s recent projects, which incorporate innovative strategies that go beyond conventional green building practices:</p>
       
       <h3>Biophilic Design</h3>
       
-      <p>Biophilic design – incorporating nature and natural elements into the built environment – has become a cornerstone of Techlab&#39;s approach to sustainable architecture.</p>
+      <p>Biophilic design – incorporating nature and natural elements into the built environment – has become a cornerstone of Blubloom Interiors' approach to sustainable architecture.</p>
       
       <p>"Humans have an innate connection to nature, and when we bring natural elements into our buildings, we not only create more aesthetically pleasing spaces but also environments that promote wellbeing and productivity," says Chen.</p>
       
-      <p>This approach manifests in various ways across Techlab&#39;s portfolio, from the living walls in the Azure Office Complex to the extensive use of natural materials and daylighting in the Skyline Residences. Research shows that biophilic elements can reduce stress, enhance creativity, and even accelerate healing in healthcare settings.</p>
+            <p>This approach manifests in various ways across Blubloom Interiors' portfolio, from the living walls in the Azure Office Complex to the extensive use of natural materials and daylighting in the Skyline Residences. Research shows that biophilic elements can reduce stress, enhance creativity, and even accelerate healing in healthcare settings.</p>
       
       <h3>Circular Economy Principles</h3>
       
-      <p>Another key aspect of Techlab&#39;s sustainable approach involves embracing circular economy principles, which aim to eliminate waste and continually reuse resources.</p>
+      <p>Another key aspect of Blubloom Interiors' sustainable approach involves embracing circular economy principles, which aim to eliminate waste and continually reuse resources.</p>
       
       <p>"We&#39;re moving away from the traditional linear model of take-make-dispose toward a circular approach where materials and buildings are designed for disassembly, reuse, and recycling," Chen explains. "This requires rethinking not just material selection but also how we detail and construct our buildings."</p>
       
@@ -133,7 +133,7 @@ const newsItems: NewsItem[] = [
       
       <p>"A building can&#39;t be considered truly sustainable if it doesn&#39;t contribute positively to the community it serves," she asserts. "This means designing spaces that are accessible, inclusive, and responsive to local needs and contexts."</p>
       
-      <p>Techlab Studio has implemented this philosophy in projects like the upcoming Downtown Cultural Center, which includes community programming spaces, affordable housing components, and public gathering areas that foster social interaction and cultural exchange.</p>
+      <p>Blubloom Interiors has implemented this philosophy in projects like the upcoming Downtown Cultural Center, which includes community programming spaces, affordable housing components, and public gathering areas that foster social interaction and cultural exchange.</p>
       
       <h3>Looking Forward</h3>
       

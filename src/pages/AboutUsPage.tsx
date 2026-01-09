@@ -102,7 +102,7 @@ const AboutUsPage: React.FC = () => {
         </video>
         <div className="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
           <div className="text-center text-white px-6">
-            <h1 className="mb-6" style={{ fontFamily: 'Arial' }}>About Techlab Studio</h1>
+            <h1 className="mb-6" style={{ fontFamily: 'Arial' }}>About Blubloom Interiors</h1>
             <p className="max-w-2xl mx-auto text-xl md:text-2xl font-light" style={{ fontFamily: 'Arial' }}>
               A visionary architecture and interior design studio
             </p>
@@ -116,7 +116,7 @@ const AboutUsPage: React.FC = () => {
           <div className="content-block mb-16">
             <h2 className="text-3xl md:text-4xl mb-8 text-white" style={{ fontFamily: 'Arial' }}>Our Story</h2>
             <p className="text-lg text-white mb-6" style={{ fontFamily: 'Arial' }}>
-              Founded in 2010, Techlab Studio began as a small practice with a big vision: to create 
+              Founded in 2010, Blubloom Interiors began as a small practice with a big vision: to create 
               architecture that positively impacts people's lives and the environment. Our founders, 
               renowned architects with decades of experience, assembled a team of talented designers 
               who shared their passion for innovative and sustainable design.
@@ -132,7 +132,7 @@ const AboutUsPage: React.FC = () => {
           <div className="content-block mb-16">
             <h2 className="text-3xl md:text-4xl mb-8 text-white" style={{ fontFamily: 'Arial' }}>Our Philosophy</h2>
             <p className="text-lg text-white mb-6" style={{ fontFamily: 'Arial' }}>
-              At Techlab Studio, we believe that thoughtful design has the power to transform spaces, 
+              At Blubloom Interiors, we believe that thoughtful design has the power to transform spaces, 
               communities, and lives. Our work is guided by three core principles:
             </p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-10">
@@ -223,11 +223,11 @@ const AboutUsPage: React.FC = () => {
           <div className="content-block mb-16">
             <h2 className="text-3xl md:text-4xl mb-8 text-white" style={{ fontFamily: 'Arial' }}>News</h2>
             <p className="text-lg text-white mb-6" style={{ fontFamily: 'Arial' }}>
-              Stay updated with the latest developments, projects, and innovations from Techlab Studio.
+              Stay updated with the latest developments, projects, and innovations from Blubloom Interiors.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <div className="glass-card p-6">
-                <h3 className="text-xl mb-3 text-white" style={{ fontFamily: 'Arial' }}>Techlab Wins Design Award</h3>
+                <h3 className="text-xl mb-3 text-white" style={{ fontFamily: 'Arial' }}>Blubloom Interiors Wins Design Award</h3>
                 <p className="text-sm text-white opacity-70 mb-3" style={{ fontFamily: 'Arial' }}>June 15, 2023</p>
                 <p className="text-white mb-4" style={{ fontFamily: 'Arial' }}>
                   Our Harmony Cultural Complex project receives international recognition for innovative sustainability features.
@@ -238,7 +238,7 @@ const AboutUsPage: React.FC = () => {
                 <h3 className="text-xl mb-3 text-white" style={{ fontFamily: 'Arial' }}>New Studio Opening</h3>
                 <p className="text-sm text-white opacity-70 mb-3" style={{ fontFamily: 'Arial' }}>May 2, 2023</p>
                 <p className="text-white mb-4" style={{ fontFamily: 'Arial' }}>
-                  Techlab expands with a new design studio in Berlin, bringing our innovative approach to Central Europe.
+                  Blubloom Interiors expands with a new design studio in Berlin, bringing our innovative approach to Central Europe.
                 </p>
                 <a href="/news/berlin-studio" className="text-primary" style={{ fontFamily: 'Arial' }}>Read More →</a>
               </div>

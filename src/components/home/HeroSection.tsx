@@ -36,7 +36,7 @@ const HeroSection: React.FC = () => {
     if (isMobile) {
       video.setAttribute('src', 'public/heromobile.mp4');
     } else {
-      video.setAttribute('src', 'public/hero.mp4');
+      video.setAttribute('src', 'public/hero.jpg');
     }
 
     video.addEventListener('loadeddata', () => {

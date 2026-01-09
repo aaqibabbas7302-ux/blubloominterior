@@ -194,7 +194,7 @@ const InteriorDesignPage: React.FC = () => {
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-8 gradient-text">Our Design Philosophy</h2>
           <p className="text-lg mb-6">
-            At Techlab Studio, we believe that interior design goes beyond aesthetics—it's about creating meaningful connections between people and spaces. Our interiors are thoughtfully crafted environments that enhance the way people live, work, and interact.
+            At Blubloom Interiors, we believe that interior design goes beyond aesthetics—it's about creating meaningful connections between people and spaces. Our interiors are thoughtfully crafted environments that enhance the way people live, work, and interact.
           </p>
           <p className="text-lg mb-6">
             We take a holistic approach to each project, considering how materials, light, color, and form come together to create cohesive and impactful spaces. Our designs are informed by research into human behavior, wellbeing, and sustainability, ensuring that they are not only beautiful but also functional and responsible.

@@ -19,8 +19,8 @@ const teamMembers: TeamMember[] = [
     name: 'Alexandra Chen',
     title: 'Principal Architect & Founder',
     image: 'https://images.pexels.com/photos/762020/pexels-photo-762020.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260',
-    bio: 'Alexandra has over 20 years of experience in architectural design and has led numerous award-winning projects. She founded Techlab Studio with a vision to create spaces that inspire and transform.',
-    email: 'alexandra@techlabstudio.com',
+    bio: 'Alexandra has over 20 years of experience in architectural design and has led numerous award-winning projects. She founded Blubloom Interiors with a vision to create spaces that inspire and transform.',
+    email: 'alexandra@blubloominteriors.com',
     linkedin: 'https://linkedin.com/in/alexandra-chen'
   },
   {
@@ -29,7 +29,7 @@ const teamMembers: TeamMember[] = [
     title: 'Design Director',
     image: 'https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260',
     bio: 'With a background in both architecture and industrial design, Marcus brings a unique perspective to every project. He leads our creative team with a focus on innovation and sustainability.',
-    email: 'marcus@techlabstudio.com',
+    email: 'marcus@blubloominteriors.com',
     linkedin: 'https://linkedin.com/in/marcus-williams'
   },
   {
@@ -38,7 +38,7 @@ const teamMembers: TeamMember[] = [
     title: 'Interior Design Lead',
     image: 'https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260',
     bio: 'Sarah specializes in creating harmonious interior spaces that balance aesthetics with functionality. Her work has been featured in numerous design publications.',
-    email: 'sarah@techlabstudio.com',
+    email: 'sarah@blubloominteriors.com',
     linkedin: 'https://linkedin.com/in/sarah-johnson'
   },
   {
@@ -47,7 +47,7 @@ const teamMembers: TeamMember[] = [
     title: 'Technical Director',
     image: 'https://images.pexels.com/photos/2379005/pexels-photo-2379005.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260',
     bio: 'David oversees the technical aspects of our projects, ensuring that innovative designs are executed with precision. He has extensive experience in sustainable building technologies.',
-    email: 'david@techlabstudio.com'
+    email: 'david@blubloominteriors.com'
   },
   {
     id: 5,
@@ -55,7 +55,7 @@ const teamMembers: TeamMember[] = [
     title: 'Project Manager',
     image: 'https://images.pexels.com/photos/1181695/pexels-photo-1181695.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260',
     bio: 'Emma coordinates our complex projects from concept to completion, ensuring they are delivered on time and exceed client expectations.',
-    email: 'emma@techlabstudio.com',
+    email: 'emma@blubloominteriors.com',
     linkedin: 'https://linkedin.com/in/emma-thompson'
   },
   {
@@ -64,7 +64,7 @@ const teamMembers: TeamMember[] = [
     title: 'Sustainability Consultant',
     image: 'https://images.pexels.com/photos/1516680/pexels-photo-1516680.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260',
     bio: 'James brings expertise in sustainable design strategies and green building certifications, helping us minimize environmental impact in all our projects.',
-    email: 'james@techlabstudio.com'
+    email: 'james@blubloominteriors.com'
   },
   {
     id: 7,
@@ -72,7 +72,7 @@ const teamMembers: TeamMember[] = [
     title: 'Visualization Specialist',
     image: 'https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260',
     bio: 'Olivia creates stunning 3D visualizations and animations that help clients experience their spaces before construction begins.',
-    email: 'olivia@techlabstudio.com',
+    email: 'olivia@blubloominteriors.com',
     linkedin: 'https://linkedin.com/in/olivia-nakamura'
   },
   {
@@ -81,7 +81,7 @@ const teamMembers: TeamMember[] = [
     title: 'Urban Design Lead',
     image: 'https://images.pexels.com/photos/2182970/pexels-photo-2182970.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260',
     bio: 'Michael focuses on larger scale urban projects and masterplanning, with a particular interest in creating vibrant, sustainable communities.',
-    email: 'michael@techlabstudio.com'
+    email: 'michael@blubloominteriors.com'
   }
 ];
 

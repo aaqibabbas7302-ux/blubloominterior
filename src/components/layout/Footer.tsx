@@ -15,7 +15,7 @@ const Footer: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Logo & Brief */}
           <div className="lg:col-span-1">
-            <h2 className="text-2xl font-serif tracking-wider mb-6">TECHLAB STUDIO</h2>
+            <h2 className="text-2xl font-serif tracking-wider mb-6">Blubloom Interiors</h2>
             <p className="text-neutral-400 mb-6">
               Crafting exceptional spaces through innovative design and architecture.
             </p>
@@ -148,12 +148,12 @@ const Footer: React.FC = () => {
               <li className="flex items-center">
                 <Mail size={20} className="text-accent mr-3" />
                 <a 
-                  href="mailto:info@techlabstudio.com" 
+                  href="mailto:info@blubloominteriors.com" 
                   className="text-neutral-400 hover:text-white transition-colors"
                   onMouseEnter={onMouseEnter}
                   onMouseLeave={onMouseLeave}
                 >
-                  info@techlabstudio.com
+                  info@blubloominteriors.com
                 </a>
               </li>
             </ul>
@@ -185,7 +185,7 @@ const Footer: React.FC = () => {
 
         <div className="border-t border-neutral-800 mt-16 pt-8 flex flex-col md:flex-row justify-between items-center">
           <p className="text-neutral-500 text-sm">
-            © {new Date().getFullYear()} Techlab Studio. All rights reserved.
+            © {new Date().getFullYear()} Blubloom Interiors. All rights reserved.
           </p>
           <div className="mt-4 md:mt-0">
             <a 

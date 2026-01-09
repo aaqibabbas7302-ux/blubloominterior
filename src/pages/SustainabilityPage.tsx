@@ -100,7 +100,7 @@ const SustainabilityPage: React.FC = () => {
             Sustainable Future
           </h1>
           <div className="max-w-2xl">
-            <p className="text-xl mb-4">Every day, our work at Techlab Studio tells the world a story about who we are and what we believe.</p>
+            <p className="text-xl mb-4">Every day, our work at Blubloom Interiors tells the world a story about who we are and what we believe.</p>
             <p className="text-xl">As designers, we have the unique privilege of reimagining the world we share, and we see firsthand the power that our work can have toward the betterment of people, places and the planet.</p>
           </div>
         </div>
@@ -110,7 +110,7 @@ const SustainabilityPage: React.FC = () => {
       <div ref={contentRef} className="container mx-auto px-6 py-20">
         <div className="max-w-4xl mx-auto mb-24">
           <p className="text-xl leading-relaxed">
-            Techlab Studio has been at the forefront of environmentally sustainable design solutions for architectural spaces since the formation of our practice. The future of architecture is an environmentally sustainable one, and we are committed to producing outcomes that are world-leading in reducing their impact on our environment, with an end goal of regenerative and climate-positive buildings.
+            Blubloom Interiors has been at the forefront of environmentally sustainable design solutions for architectural spaces since the formation of our practice. The future of architecture is an environmentally sustainable one, and we are committed to producing outcomes that are world-leading in reducing their impact on our environment, with an end goal of regenerative and climate-positive buildings.
           </p>
         </div>
 
@@ -206,7 +206,7 @@ const SustainabilityPage: React.FC = () => {
               <div className="glass-effect p-8">
                 <h3 className="text-2xl mb-4">Zero Carbon Certification</h3>
                 <p className="mb-4">
-                  Techlab Studio is committed to achieving zero carbon certification from recognized environmental institutes for all major projects. Our Echo Residences project has already been recognized as a net-zero carbon building, setting a new standard in residential architecture.
+                  Blubloom Interiors is committed to achieving zero carbon certification from recognized environmental institutes for all major projects. Our Echo Residences project has already been recognized as a net-zero carbon building, setting a new standard in residential architecture.
                 </p>
                 {/* <Link 
                   to="/projects/echo-residences" 
@@ -236,10 +236,10 @@ const SustainabilityPage: React.FC = () => {
               Example
             </h2>
             <p className="text-xl mb-8">
-              Sustainability at Techlab Studio means ensuring we lead by example. We strive to operate our offices in an environmentally responsible way and have been awarded carbon neutrality certification in the operations of our global offices.
+              Sustainability at Blubloom Interiors means ensuring we lead by example. We strive to operate our offices in an environmentally responsible way and have been awarded carbon neutrality certification in the operations of our global offices.
             </p>
-            <Link 
-              to="/news/techlab-carbon-neutral" 
+              <Link 
+                to="/news/blubloom-carbon-neutral" 
               className="arrow-link"
               onMouseEnter={() => setCursorType('hover')}
               onMouseLeave={() => setCursorType('default')}
@@ -257,7 +257,7 @@ const SustainabilityPage: React.FC = () => {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mt-8">
               <div className="text-center">
                 <span className="text-3xl text-primary block mb-2">1</span>
-                <h4 className="text-sm mb-2">Direct emissions owned or controlled by Techlab Studio</h4>
+                <h4 className="text-sm mb-2">Direct emissions owned or controlled by Blubloom Interiors</h4>
               </div>
               <div className="text-center">
                 <span className="text-3xl text-primary block mb-2">2</span>
@@ -278,7 +278,7 @@ const SustainabilityPage: React.FC = () => {
             <article className="glass-effect p-6">
               <p className="text-primary text-sm mb-2">News</p>
               <p className="text-sm text-neutral-400 mb-4">December 15, 2024</p>
-              <h3 className="text-xl mb-4">Techlab Studio Collaborates with Environmental Institute on New Sustainable Design Practices</h3>
+              <h3 className="text-xl mb-4">Blubloom Interiors Collaborates with Environmental Institute on New Sustainable Design Practices</h3>
               <Link 
                 to="/news/sustainable-design-collaboration" 
                 className="arrow-link"

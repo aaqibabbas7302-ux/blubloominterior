@@ -248,12 +248,12 @@ const ContactUsPage: React.FC = () => {
                     <h3 className="text-xl mb-2">Email</h3>
                     <p className="text-neutral-300">
                       <a 
-                        href="mailto:info@techlabstudio.com" 
+                        href="mailto:info@blubloominteriors.com" 
                         className="hover:text-primary transition-colors"
                         onMouseEnter={() => setCursorType('hover')}
                         onMouseLeave={() => setCursorType('default')}
                       >
-                        info@techlabstudio.com
+                        info@blubloominteriors.com
                       </a>
                     </p>
                   </div>
@@ -293,7 +293,7 @@ const ContactUsPage: React.FC = () => {
             allowFullScreen 
             loading="lazy" 
             referrerPolicy="no-referrer-when-downgrade"
-            title="Techlab Studio Location"
+            title="Blubloom Interiors Location"
           />
         </div>
       </section>

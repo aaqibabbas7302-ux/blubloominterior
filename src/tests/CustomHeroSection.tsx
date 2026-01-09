@@ -132,7 +132,7 @@ const CustomHeroSection: React.FC = () => {
         </div>
         
         <h1 ref={titleRef} className="mb-6 text-white">
-          CUSTOM TECHLAB STUDIO
+          CUSTOM Blubloom Interiors
         </h1>
         
         <p ref={subtitleRef} className="max-w-xl mx-auto mb-12 text-xl md:text-2xl opacity-90">
